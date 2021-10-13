@@ -1,1 +1,20 @@
-To start watching packets, you first need to download the tool and set it up (See the readme for instructions on running manually through the command prompt). It is available for macOS, Linux, and Windows, and can be downloaded [here](https://ci.rtm516.co.uk/job/pakkit/job/master/). It downloads as a zip file which you unzip using an unzipping tool and inside there will be a file called pakkit. Run that file and it should make all the files you need. It'll open up a GUI that asks for a platform (Bedrock or Java), a version (like 1.16.4, etc), an IP, and 2 ports. For platform and version, you should input the version you are using, for IP, put the IP of the server that you want to watch the packets on (if the server is hosted locally put 127.0.0.1), for Connect Port, put the port of the server you want to connect to, and in Listen Port put the port that you want pakkit to be started on. This will be the port you connect to from Minecraft. To join the pakkit server, launch the same Minecraft version and platform that you started pakkit with, and for the IP put in the IP of the device that is running pakkit (likely the same device, so you'd input 127.0.0.1) and then a colon and the listen port that you started pakkit with, so if I started pakkit on the device I am trying to connect to with port 25566, I'd put in 127.0.0.1:25566. Connect to the server and you should be in! You can filter packets if you want so you only see some, you can edit and resend certain packets, and you can even use scripting to do certain things when a certain packet gets sent. If you are having any trouble with pakkit, you can join our discord linked in the readme. Enjoy using pakkit!
+1. Download and unzip downloaded archive, or clone it to run manually (see [README](https://github.com/Heath123/pakkit#readme)).
+
+It's available for macOS, Linux, and Windows, and archives can be downloaded [here](https://github.com/Heath123/pakkit/releases/latest).
+
+2. Run the executable so it should make all the files you need and open a GUI.
+
+3. Select a platform (Bedrock or Java edition), version, IP and 2 ports (server and listen one).
+
+4. Press "Start!"
+
+5. Launch Minecraft and connect to `localhost` with listen port you specified earlier (ex. `localhost:25566`).
+
+With pakkit you can:
+- filter packets if you want so you only see some;
+- edit and resend certain packets;
+- use scripting to do certain things when a certain packet gets sent.
+
+If you are having any trouble with pakkit, you can join our discord linked in the readme.
+
+Enjoy using pakkit!
